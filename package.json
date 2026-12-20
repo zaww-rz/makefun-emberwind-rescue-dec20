@@ -1,0 +1,1 @@
+{"description":"EMBERWIND RESCUE — your wing is on fire: dive to starve the flames, climb to save the valley. A make.fun best-flight-game entry.","engines":{"node":">=22"},"license":"MIT","name":"makefun-emberwind-rescue-dec20","private":true,"scripts":{"build":"node main.ts","test":"node test.mjs"},"type":"module","version":"1.0.0"}
